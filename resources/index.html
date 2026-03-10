@@ -5,11 +5,11 @@
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
         <meta name="robots" content="noindex, nofollow">
         <title>Slope</title>
-        <link rel="stylesheet" href="style.css">
-        <script src="UnityProgress.js"></script>
-        <script src="UnityLoader.js"></script>
+        <link rel="stylesheet" href="/resources/style.css">
+        <script src="/resources/UnityProgress.js"></script>
+        <script src="/resources/UnityLoader.js"></script>
         <script>
-          var gameInstance = UnityLoader.instantiate("gameContainer", "slope_new.json", {onProgress: UnityProgress,Module: {onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}});
+          var gameInstance = UnityLoader.instantiate("gameContainer", "/resources/slope_new.json", {onProgress: UnityProgress,Module: {onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}});
         </script>
     </head>
     <body>
