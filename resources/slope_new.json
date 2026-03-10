@@ -1,9 +1,9 @@
 {
 "companyName": "IDnet",
 "productName": "Slope",
-"dataUrl": "/phonehome/serve/slope_newdata.unityweb",
-"wasmCodeUrl": "/phonehome/serve/slope_newwasmcode.unityweb",
-"wasmFrameworkUrl": "/resources/slope_newwasmframework.unityweb",
+"dataUrl": "../phonehome/serve/slope_newdata.unityweb",
+"wasmCodeUrl": "../phonehome/serve/slope_newwasmcode.unityweb",
+"wasmFrameworkUrl": "slope_newwasmframework.unityweb",
 "TOTAL_MEMORY": 268435456,
 "graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
 "webglContextAttributes": {"preserveDrawingBuffer": false},
